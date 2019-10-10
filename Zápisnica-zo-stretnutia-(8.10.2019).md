@@ -1,9 +1,13 @@
 # Zápisnica zo stretnutia čelnov tímu
+
 **Dátum:** 8.10.2019
+
 **Čas:** 11:30
+
 **Prítomní:** Matúš Gál, Dáša Keszeghová, Rebeka Sojka, Jakub Švorc
 
 ## Plán: 
+
 * Zakomponovať pripomienky do katalógu požiadaviek 
 * Vytvoriť kartičky v GITe na organizáciu aktivít projektu 
 * Navštíviť centrum podpory študentov so špecifickými potrebami (CPŠ) a informovať sa, aký majú vzhľad aplikácie, ktroré sú ľahko ovládateľné pre študentov so zrakovým postíhnutím
