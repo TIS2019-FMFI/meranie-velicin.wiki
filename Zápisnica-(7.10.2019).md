@@ -1,8 +1,10 @@
-dátum: 7.10.2019
+# Zápisnica zo stretnutia so zadávateľom
 
-čas: 14:00
+**Dátum:** 7.10.2019
 
-prítomní členovia: Rebeka Sojka, Dáša Keszeghová, Matúš Gál, Jakub Švorc
+**Čas:** 14:00
+
+**Prítomní:** Rebeka Sojka, Dáša Keszeghová, Matúš Gál, Jakub Švorc
 
 ## Agenda
 Stretnutie so zadávateľom a spracovanie požiadaviek.
