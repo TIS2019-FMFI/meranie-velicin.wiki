@@ -14,4 +14,3 @@
 * Premyslieť si, ako sa bude aplikácia inštalovať aby bola jednoducho poskytnuteľná všetkým študentom
 * Zoznámiť sa s programom NVDA, ktorý číta obrazovku 
 	
-
