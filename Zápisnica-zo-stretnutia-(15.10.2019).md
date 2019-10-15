@@ -24,6 +24,7 @@
 ### Jakub
 * nastavenie meranie - spúštanie, perióda, koniec - zvukové upozornenie
 * spustenie aplikacie - dvojklik
+* upraviť text podľa pripomienok zadávateľky
 
 ### Dáša
 * povytvára issues na upravovanie KP
