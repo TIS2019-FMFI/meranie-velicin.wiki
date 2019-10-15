@@ -32,5 +32,5 @@
 * načítanie merania do aplikácie (3.1.9)
 * premenovať - "úvodné slovo" na"Účel katalógu požiadaviek" 
 
-###Zistiť:
+### Zistiť:
 * pripojenie prístroju k PC
