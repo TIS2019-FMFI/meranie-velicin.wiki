@@ -12,8 +12,8 @@
 
 ### Rebeka
 * dopíše do KP používateľské rozhranie
-* 3.1.7 - dopisat po merani
-* pidať - softvér bude pripravený aj na pripojenie špecializovaného zariadenia, ktoré dodá cvičiaci, na čítanie grafov ...
+* 3.1.7 - dopísať po merani
+* pridať - softvér bude pripravený aj na pripojenie špecializovaného zariadenia, ktoré dodá cvičiaci, na čítanie grafov ...
 (do možných rozšírení)
 
 ### Matúš
