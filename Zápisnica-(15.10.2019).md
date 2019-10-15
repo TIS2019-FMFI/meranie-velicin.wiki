@@ -42,4 +42,4 @@ Prediskutovali sme všetky nedostatky, ktoré boli najdené v KP. Každý člen 
 * premenovať - "úvodné slovo" na"Účel katalógu požiadaviek" 
 
 ### Zistiť:
-* pripojenie prístroju k PC
+* pripojenie prístroja k PC
