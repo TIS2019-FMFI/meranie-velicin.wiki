@@ -7,4 +7,10 @@
 
 **Prítomní:** Matúš Gál, Dáša Keszeghová, Rebeka Sojka, Jakub Švorc
 
-## Plán: 
+## Agenda:
+
+
+## Výsledky stretnutia:
+
+
+## Naplanované úlohy:
