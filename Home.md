@@ -9,3 +9,4 @@ Tím: SGŠK
 * [Stretnutie so zadávateľom](https://github.com/TIS2019-FMFI/meranie-velicin/wiki/Stretnutie-so-zad%C3%A1vate%C4%BEom)
 * [8.10.2019](https://github.com/TIS2019-FMFI/meranie-velicin/wiki/Z%C3%A1pisnica-(8.10.2019))
 * [15.10.2019](https://github.com/TIS2019-FMFI/meranie-velicin/wiki/Z%C3%A1pisnica-(15.10.2019))
+* [22.10.2019](https://github.com/TIS2019-FMFI/meranie-velicin/wiki/Z%C3%A1pisnica-(22.10.2019))
