@@ -15,7 +15,7 @@ Každý člen tímu splnil svoje pridelené úlohy, všetci sa zúčastnili na s
 
 Stretnutie členov tímu a úprava katlógu požiadaviek. 
 Prediskutovanie tvorby návrhových modelov. Tvorba niektorých návrhov.
-Ovládanie myšou zistíme na základe testovania GUI
+Ovládanie myšou zistíme na základe testovania GUI.
 
 ## Výsledky stretnutia:
 
