@@ -30,10 +30,12 @@ Každý člen tímu dostal úlohy, ktoré má urobiť.
 * urobiť návrh používateľského rozhrania
 
 ### Matúš
-* opojenie pristroja (keď sa nemerá, keď prebieha meranie)
+* odpojenie pristroja (keď sa nemerá, keď prebieha meranie)
+* dátový model 
 
 ### Jakub
 * 2.2. a 3.1.2. či nie aj napätie
+* komunikácia so zadávateľom, doriešiť/dozistovať potrebné informácie o prístroji + informácie o vhodnom ovládaní pre nevidiacich (scrollovanie)
 
 ### Dáša
 * vytvorit ISSUES
