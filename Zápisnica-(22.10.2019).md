@@ -51,3 +51,5 @@ Každý člen tímu dostal úlohy, ktoré má urobiť.
 * scrollovanie tabuľky
 * nastavenie portu - zistiť keď sa nám zapožičá prístroj
 * návrh časť A - po zapožičaní prístroju
+
+https://www.manualslib.com/manual/1541224/Pro-Skit-Mt-1820.html?page=23&fbclid=IwAR3eWxgDtYELMBwQ8Mjg32G2OKM3PJzRi60BTnIrHEFOz7XbM7o0yJ_ry-A
