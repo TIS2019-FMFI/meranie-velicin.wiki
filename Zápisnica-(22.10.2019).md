@@ -7,20 +7,18 @@
 
 **Prítomní:** Matúš Gál, Dáša Keszeghová, Rebeka Sojka, Jakub Švorc
 
-## Zhodnotenie práce:
+## Agenda
 
-Každý člen tímu splnil svoje pridelené úlohy, všetci sa zúčastnili na stretnutí s cvičiacim.
-
-## Agenda:
-
+* Zhodnotenie práce
 * Stretnutie členov tímu a úprava katlógu požiadaviek. 
 * Prediskutovanie tvorby návrhových modelov. 
 * Tvorba niektorých návrhov.
 * Ovládanie myšou zistíme na základe testovania GUI.
 
-## Výsledky stretnutia:
+## Priebeh stretnutia
 
-Každý člen tímu dostal úlohy, ktoré má urobiť. 
+* zhodnotenie práce: Každý člen tímu splnil svoje pridelené úlohy, všetci sa zúčastnili na stretnutí s cvičiacim.
+* Každý člen tímu dostal úlohy, ktoré má urobiť. 
 
 ## Naplanované úlohy: 
 Členovia tímu dopíšu do KP nasledujúce informácie:
