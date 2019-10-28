@@ -6,15 +6,15 @@
 
 **Prítomní:** Matúš Gál, Dáša Keszeghová, Rebeka Sojka, Jakub Švorc
 
-## Agenda:
+## Agenda
 
 Stretnutie členov tímu a pokračovanie v tvorbe katalógu požiadaviek.
 
-## Výsledky stretnutia:
+## Výsledky stretnutia
 
 Pripomienky spomínané na stretnutí sa zakomponujú do KP.
 
-## Naplanované úlohy:
+## Naplanované úlohy
 
 * Zakomponovať pripomienky do katalógu požiadaviek 
 * Vytvoriť kartičky v GITe na organizáciu aktivít projektu 
