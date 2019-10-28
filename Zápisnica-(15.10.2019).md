@@ -7,15 +7,15 @@
 
 **Prítomní:** Matúš Gál, Dáša Keszeghová, Rebeka Sojka, Jakub Švorc
 
-## Agenda:
+## Agenda
 
 Stretnutie členov tímu a úprava katlógu požiadaviek. Zoznámenie sa s programom NVDA.
 
-## Výsledky stretnutia:
+## Výsledky stretnutia
 
 Prediskutovali sme všetky nedostatky, ktoré boli najdené v KP. Každý člen tímu dostal úlohy, ktoré má urobiť.
 
-## Naplanované úlohy: 
+## Naplanované úlohy 
 Členovia tímu dopíšu do KP nasledujúce informácie:
 
 ### Rebeka
