@@ -20,7 +20,7 @@
 * zhodnotenie práce: Každý člen tímu splnil svoje pridelené úlohy, všetci sa zúčastnili na stretnutí s cvičiacim.
 * Každý člen tímu dostal úlohy, ktoré má urobiť. 
 
-## Naplanované úlohy: 
+## Naplanované úlohy
 Členovia tímu dopíšu do KP nasledujúce informácie:
 
 ### Rebeka
