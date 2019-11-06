@@ -9,14 +9,14 @@
 
 ## Agenda
 
-* Práca s prístrojom (multimettrom), zistovanie detegovania veličiny 
+* Práca s prístrojom (multimetrom), zistovanie detegovania veličiny 
 * Kreslenie UML diagramov 
-* Prediskutovanie implementacie
+* Prediskutovanie implementácie
 * Tvorba dokumentu Návrh
 
 ## Priebeh stretnutia
 
-* pracovala sme s multimetrom, yistovali sme akź formát nám prístroj vracia
+* pracovali sme s multimetrom, zistovali sme aký formát nám prístroj vracia
 * tvorba UML class diagramu
 * skontrolovanie odoslania KP zadávateľke
 
