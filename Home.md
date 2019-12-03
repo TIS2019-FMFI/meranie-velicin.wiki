@@ -13,3 +13,4 @@ Tím: SGŠK
 * [29.10.2019](https://github.com/TIS2019-FMFI/meranie-velicin/wiki/Z%C3%A1pisnica-(29.10.2019))
 * [5.11.2019](https://github.com/TIS2019-FMFI/meranie-velicin/wiki/Z%C3%A1pisnica-(5.11.2019))
 * [19.11.2019](https://github.com/TIS2019-FMFI/meranie-velicin/wiki/Z%C3%A1pisnica-(19.11.2019))
+* [3.12.2019](https://github.com/TIS2019-FMFI/meranie-velicin/wiki/Z%C3%A1pisnica-(3.12.2019))
