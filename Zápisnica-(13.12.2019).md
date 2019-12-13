@@ -8,7 +8,7 @@
 
 ## Agenda
 
-Stretnutie členov tímu, prediskutovanie implementácie - čo kto implementuje, na aké prblémy sme narazili, čo treba upraviť - na základe toho dopisovať popis implementácie.
+Stretnutie členov tímu, prediskutovanie implementácie - čo kto implementuje, na aké problémy sme narazili, čo treba upraviť - na základe toho dopisovať popis implementácie.
 
 ## Výsledky stretnutia
 
