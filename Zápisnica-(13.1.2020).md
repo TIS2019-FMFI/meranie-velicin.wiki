@@ -8,6 +8,7 @@
 
 ## Agenda
 Na stretnutí sa prekonzultoval stav projektu. Čo všetko ešte treba dorobiť, čo nefunguje.
+
     
 
 ## Výsledky stretnutia
